@@ -1,0 +1,33 @@
+keywords:
+  commitment:
+    - "submit"
+    - "review"
+    - "send"
+    - "deploy"
+    - "share"
+    - "connect"
+    - "will do"
+    - "i will"
+  timebound:
+    - "eod"
+    - "today"
+    - "tomorrow"
+    - "by friday"
+    - "this week"
+
+trustedSenders:
+  - "manager@company.com"
+
+escalationLadder:
+  - level: 1
+    delayMinutes: 1
+    method: "notification"
+  - level: 2
+    delayMinutes: 1
+    method: "whatsapp"
+  - level: 3
+    delayMinutes: 1
+    method: "overlay"
+  - level: 4
+    delayMinutes: 1
+    method: "summary"
